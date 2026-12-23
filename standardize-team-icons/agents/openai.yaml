@@ -1,0 +1,4 @@
+interface:
+  display_name: "队徽处理"
+  short_description: "批量规范队徽尺寸、圆形样式、透明背景、清晰度和文件名"
+  default_prompt: "使用 $standardize-team-icons 按队徽规范处理我提供的单张或批量图标，并输出经过验证的 250×250 PNG。"

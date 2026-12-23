@@ -1,0 +1,15 @@
+{
+  "crex": {
+    "url": "https://crex.com/api/search/redisearch",
+    "outcome": "HTTP 403 blocked for exact-name queries"
+  },
+  "cricbuzz": {
+    "urls": [
+      "https://www.cricbuzz.com/cricket-team",
+      "https://www.cricbuzz.com/cricket-team/domestic",
+      "https://www.cricbuzz.com/cricket-team/women",
+      "https://www.cricbuzz.com/cricket-team/league"
+    ],
+    "outcome": "HTTP 200 directories checked for exact team-name/code mappings"
+  }
+}

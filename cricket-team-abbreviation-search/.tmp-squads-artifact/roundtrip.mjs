@@ -1,0 +1,1 @@
+import { FileBlob, SpreadsheetFile } from "@oai/artifact-tool"; const wb=await SpreadsheetFile.importXlsx(await FileBlob.load("C:/Users/admins003/Desktop/squads.xlsx")); const out=await SpreadsheetFile.exportXlsx(wb); await out.save("C:/Users/admins003/.codex/skills/cricket-team-abbreviation-search/.tmp-squads-artifact/roundtrip.xlsx");

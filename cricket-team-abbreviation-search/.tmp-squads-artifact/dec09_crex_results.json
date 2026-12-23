@@ -1,0 +1,789 @@
+[
+  {
+    "row": 72,
+    "id": "899303485970991105",
+    "name": "Meru Thunders",
+    "url": "https://crex.com/team/meru-thunders-1M0",
+    "status": 200,
+    "codes": [
+      "MT"
+    ]
+  },
+  {
+    "row": 77,
+    "id": "899300439702542336",
+    "name": "Eldoret Tigers",
+    "url": "https://crex.com/team/eldoret-tigers-1M3",
+    "status": 200,
+    "codes": [
+      "ET"
+    ]
+  },
+  {
+    "row": 78,
+    "id": "899300439463415808",
+    "name": "Haryana Warriors",
+    "url": "https://crex.com/team/haryana-warriors-1M4",
+    "status": 200,
+    "codes": [
+      "HW"
+    ]
+  },
+  {
+    "row": 488,
+    "id": "891353806435479552",
+    "name": "Southern Rocks",
+    "url": "https://crex.com/team/southern-rocks-148",
+    "status": 200,
+    "codes": [
+      "SR"
+    ]
+  },
+  {
+    "row": 2601,
+    "id": "886869391071789230",
+    "name": "Nepal A",
+    "url": "https://crex.com/team/nepal-a-1GD",
+    "status": 200,
+    "codes": [
+      "NEP-A"
+    ]
+  },
+  {
+    "row": 10498,
+    "id": "886869318053150997",
+    "name": "Uganda",
+    "url": "https://crex.com/team/uganda-HO",
+    "status": 200,
+    "codes": [
+      "UGN"
+    ]
+  },
+  {
+    "row": 12647,
+    "id": "886869299824705664",
+    "name": "Gulf Giants",
+    "url": "https://crex.com/team/gulf-giants-M5",
+    "status": 200,
+    "codes": [
+      "GG"
+    ]
+  },
+  {
+    "row": 12649,
+    "id": "886869299824705662",
+    "name": "Dubai Capitals",
+    "url": "https://crex.com/team/dubai-capitals-M4",
+    "status": 200,
+    "codes": [
+      "DC"
+    ]
+  },
+  {
+    "row": 13677,
+    "id": "886869290702094434",
+    "name": "Ias Invincibles",
+    "url": "https://crex.com/team/ias-invincibles-K2",
+    "status": 200,
+    "codes": [
+      "IAI"
+    ]
+  },
+  {
+    "row": 13678,
+    "id": "886869290702094433",
+    "name": "Majees Titans",
+    "url": "https://crex.com/team/majees-titans-K7",
+    "status": 200,
+    "codes": [
+      "MAT"
+    ]
+  },
+  {
+    "row": 13680,
+    "id": "886869290702094431",
+    "name": "Royal Oman Stallions",
+    "url": "https://crex.com/team/royal-oman-stallions-K1",
+    "status": 200,
+    "codes": [
+      "ROS"
+    ]
+  },
+  {
+    "row": 14809,
+    "id": "886869277104161234",
+    "name": "Nepal A",
+    "url": "https://crex.com/team/nepal-a-1GD",
+    "status": 200,
+    "codes": [
+      "NEP-A"
+    ]
+  },
+  {
+    "row": 15238,
+    "id": "886869277104160805",
+    "name": "Abu Dhabi Knight Riders",
+    "url": "https://crex.com/team/abu-dhabi-knight-riders-M3",
+    "status": 200,
+    "codes": [
+      "ADKR"
+    ]
+  },
+  {
+    "row": 15897,
+    "id": "886869267985744250",
+    "name": "Larkana Region",
+    "url": "https://crex.com/team/larkana-region-TF",
+    "status": 200,
+    "codes": [
+      "LRK"
+    ]
+  },
+  {
+    "row": 16280,
+    "id": "886869263434924527",
+    "name": "Jersey",
+    "url": "https://crex.com/team/jersey-6Y",
+    "status": 200,
+    "codes": [
+      "JSY"
+    ]
+  },
+  {
+    "row": 16421,
+    "id": "886869263434924386",
+    "name": "Italy",
+    "url": "https://crex.com/team/italy-IS",
+    "status": 200,
+    "codes": [
+      "ITA"
+    ]
+  },
+  {
+    "row": 16426,
+    "id": "886869263434924381",
+    "name": "Chandigarh",
+    "url": "https://crex.com/team/chandigarh-GF",
+    "status": 200,
+    "codes": [
+      "CG"
+    ]
+  },
+  {
+    "row": 16479,
+    "id": "886869263434924328",
+    "name": "Karnataka",
+    "url": "https://crex.com/team/karnataka-H9",
+    "status": 200,
+    "codes": [
+      "KAR"
+    ]
+  },
+  {
+    "row": 16480,
+    "id": "886869263434924327",
+    "name": "Gujarat",
+    "url": "https://crex.com/team/gujarat-GX",
+    "error": "HTTP Error 408: Request Time-out"
+  },
+  {
+    "row": 16519,
+    "id": "886869263434924288",
+    "name": "Madhya Pradesh",
+    "url": "https://crex.com/team/madhya-pradesh-GQ",
+    "status": 200,
+    "codes": [
+      "MP"
+    ]
+  },
+  {
+    "row": 16691,
+    "id": "886869263434924116",
+    "name": "Faisalabad Region",
+    "url": "https://crex.com/team/faisalabad-region-SW",
+    "status": 200,
+    "codes": [
+      "FAIS"
+    ]
+  },
+  {
+    "row": 16803,
+    "id": "886869258863133144",
+    "name": "USA U19",
+    "url": "https://crex.com/team/usa-u19-TE",
+    "status": 200,
+    "codes": [
+      "USA U19"
+    ]
+  },
+  {
+    "row": 19021,
+    "id": "886869240332697854",
+    "name": "Matabeleland Tuskers",
+    "url": "https://crex.com/team/matabeleland-tuskers-145",
+    "status": 200,
+    "codes": [
+      "MT"
+    ]
+  },
+  {
+    "row": 20280,
+    "id": "886869226223059439",
+    "name": "Nairobi Lions",
+    "url": "https://crex.com/team/nairobi-lions-1M1",
+    "status": 200,
+    "codes": [
+      "NL"
+    ]
+  },
+  {
+    "row": 20426,
+    "id": "886869226223059293",
+    "name": "Northern Strikers",
+    "url": "https://crex.com/team/northern-strikers-DJ",
+    "status": 200,
+    "codes": [
+      "NS"
+    ]
+  },
+  {
+    "row": 20754,
+    "id": "886869226223058965",
+    "name": "Bhutan",
+    "url": "https://crex.com/team/bhutan-Z9",
+    "status": 200,
+    "codes": [
+      "BHU"
+    ]
+  },
+  {
+    "row": 20755,
+    "id": "886869226223058964",
+    "name": "Thailand",
+    "url": "https://crex.com/team/thailand-IP",
+    "status": 200,
+    "codes": [
+      "THAI"
+    ]
+  },
+  {
+    "row": 20857,
+    "id": "886869221831623074",
+    "name": "Hobart Hurricanes",
+    "url": "https://crex.com/team/hobart-hurricanes-40",
+    "status": 200,
+    "codes": [
+      "HBH"
+    ]
+  },
+  {
+    "row": 20882,
+    "id": "886869221831623049",
+    "name": "Maldives",
+    "url": "https://crex.com/team/maldives-IQ",
+    "status": 200,
+    "codes": [
+      "MDV"
+    ]
+  },
+  {
+    "row": 20889,
+    "id": "886869221831623042",
+    "name": "Bahrain",
+    "url": "https://crex.com/team/bahrain-PM",
+    "status": 200,
+    "codes": [
+      "BHR"
+    ]
+  },
+  {
+    "row": 20938,
+    "id": "886869221831622993",
+    "name": "Mumbai",
+    "url": "https://crex.com/team/mumbai-GP",
+    "status": 200,
+    "codes": [
+      "MUM"
+    ]
+  },
+  {
+    "row": 21512,
+    "id": "886869216584548615",
+    "name": "Mountaineers",
+    "url": "https://crex.com/team/mountaineers-146",
+    "status": 200,
+    "codes": [
+      "MONT"
+    ]
+  },
+  {
+    "row": 21515,
+    "id": "886869216584548612",
+    "name": "Perth Scorchers",
+    "url": "https://crex.com/team/perth-scorchers-4N",
+    "status": 200,
+    "codes": [
+      "PRS"
+    ]
+  },
+  {
+    "row": 21516,
+    "id": "886869216584548611",
+    "name": "Brisbane Heat",
+    "url": "https://crex.com/team/brisbane-heat-4J",
+    "status": 200,
+    "codes": [
+      "BRH"
+    ]
+  },
+  {
+    "row": 21519,
+    "id": "886869216584548608",
+    "name": "Western Province",
+    "url": "https://crex.com/team/western-province-J7",
+    "status": 200,
+    "codes": [
+      "WP"
+    ]
+  },
+  {
+    "row": 21541,
+    "id": "886869216584548586",
+    "name": "Haryana",
+    "url": "https://crex.com/team/haryana-GL",
+    "status": 200,
+    "codes": [
+      "HAR"
+    ]
+  },
+  {
+    "row": 21542,
+    "id": "886869216584548585",
+    "name": "Maharashtra",
+    "url": "https://crex.com/team/maharashtra-GZ",
+    "status": 200,
+    "codes": [
+      "MAH"
+    ]
+  },
+  {
+    "row": 21543,
+    "id": "886869216584548584",
+    "name": "Andhra",
+    "url": "https://crex.com/team/andhra-GN",
+    "status": 200,
+    "codes": [
+      "ANDR"
+    ]
+  },
+  {
+    "row": 21544,
+    "id": "886869216584548583",
+    "name": "Jharkhand",
+    "url": "https://crex.com/team/jharkhand-H6",
+    "status": 200,
+    "codes": [
+      "JHKD"
+    ]
+  },
+  {
+    "row": 21545,
+    "id": "886869216584548582",
+    "name": "Tripura",
+    "url": "https://crex.com/team/tripura-HA",
+    "status": 200,
+    "codes": [
+      "TRI"
+    ]
+  },
+  {
+    "row": 21547,
+    "id": "886869216584548580",
+    "name": "Himachal Pradesh",
+    "url": "https://crex.com/team/himachal-pradesh-H1",
+    "status": 200,
+    "codes": [
+      "HP"
+    ]
+  },
+  {
+    "row": 21548,
+    "id": "886869216584548579",
+    "name": "Baroda",
+    "url": "https://crex.com/team/baroda-GW",
+    "status": 200,
+    "codes": [
+      "BRD"
+    ]
+  },
+  {
+    "row": 21550,
+    "id": "886869216584548577",
+    "name": "Railways",
+    "url": "https://crex.com/team/railways-H8",
+    "status": 200,
+    "codes": [
+      "RLYS"
+    ]
+  },
+  {
+    "row": 21551,
+    "id": "886869216584548576",
+    "name": "Bengal",
+    "url": "https://crex.com/team/bengal-H4",
+    "status": 200,
+    "codes": [
+      "BEN"
+    ]
+  },
+  {
+    "row": 21552,
+    "id": "886869216584548575",
+    "name": "Saurashtra",
+    "url": "https://crex.com/team/saurashtra-GT",
+    "status": 200,
+    "codes": [
+      "SAUR"
+    ]
+  },
+  {
+    "row": 21554,
+    "id": "886869216584548573",
+    "name": "Chhattisgarh",
+    "url": "https://crex.com/team/chhattisgarh-H0",
+    "status": 200,
+    "codes": [
+      "CHG"
+    ]
+  },
+  {
+    "row": 21556,
+    "id": "886869216584548571",
+    "name": "Services",
+    "url": "https://crex.com/team/services-GR",
+    "status": 200,
+    "codes": [
+      "SER"
+    ]
+  },
+  {
+    "row": 21557,
+    "id": "886869216584548570",
+    "name": "Bihar",
+    "url": "https://crex.com/team/bihar-GD",
+    "status": 200,
+    "codes": [
+      "BIHR"
+    ]
+  },
+  {
+    "row": 21561,
+    "id": "886869216584548566",
+    "name": "Uttarakhand",
+    "url": "https://crex.com/team/uttarakhand-GY",
+    "status": 200,
+    "codes": [
+      "UTK"
+    ]
+  },
+  {
+    "row": 21563,
+    "id": "886869216584548564",
+    "name": "Kerala",
+    "url": "https://crex.com/team/kerala-GJ",
+    "status": 200,
+    "codes": [
+      "KER"
+    ]
+  },
+  {
+    "row": 21564,
+    "id": "886869216584548563",
+    "name": "Vidarbha",
+    "url": "https://crex.com/team/vidarbha-GU",
+    "status": 200,
+    "codes": [
+      "VID"
+    ]
+  },
+  {
+    "row": 21565,
+    "id": "886869216584548562",
+    "name": "Tamil Nadu",
+    "url": "https://crex.com/team/tamil-nadu-H7",
+    "status": 200,
+    "codes": [
+      "TN"
+    ]
+  },
+  {
+    "row": 21566,
+    "id": "886869216584548561",
+    "name": "Uttar Pradesh",
+    "url": "https://crex.com/team/uttar-pradesh-HD",
+    "status": 200,
+    "codes": [
+      "UP"
+    ]
+  },
+  {
+    "row": 21567,
+    "id": "886869216584548560",
+    "name": "Odisha",
+    "url": "https://crex.com/team/odisha-H3",
+    "status": 200,
+    "codes": [
+      "ODSA"
+    ]
+  },
+  {
+    "row": 21568,
+    "id": "886869216584548559",
+    "name": "Puducherry",
+    "url": "https://crex.com/team/puducherry-GM",
+    "status": 200,
+    "codes": [
+      "PDC"
+    ]
+  },
+  {
+    "row": 21569,
+    "id": "886869216584548558",
+    "name": "Assam",
+    "url": "https://crex.com/team/assam-H2",
+    "status": 200,
+    "codes": [
+      "ASM"
+    ]
+  },
+  {
+    "row": 21581,
+    "id": "886869216584548546",
+    "name": "Sindh",
+    "url": "https://crex.com/team/sindh-74",
+    "status": 200,
+    "codes": [
+      "Sindh"
+    ]
+  },
+  {
+    "row": 21585,
+    "id": "886869216584548542",
+    "name": "Rajasthan",
+    "url": "https://crex.com/team/rajasthan-GV",
+    "status": 200,
+    "codes": [
+      "RAJ"
+    ]
+  },
+  {
+    "row": 21586,
+    "id": "886869216584548541",
+    "name": "Hyderabad",
+    "url": "https://crex.com/team/hyderabad-H5",
+    "status": 200,
+    "codes": [
+      "HYD"
+    ]
+  },
+  {
+    "row": 21587,
+    "id": "886869216584548540",
+    "name": "Punjab",
+    "url": "https://crex.com/team/punjab-HC",
+    "status": 200,
+    "codes": [
+      "PUN"
+    ]
+  },
+  {
+    "row": 21603,
+    "id": "886869216584548524",
+    "name": "Canada",
+    "url": "https://crex.com/team/canada-70",
+    "status": 200,
+    "codes": [
+      "CAN"
+    ]
+  },
+  {
+    "row": 21605,
+    "id": "886869216584548522",
+    "name": "Singapore",
+    "url": "https://crex.com/team/singapore-6R",
+    "status": 200,
+    "codes": [
+      "SIN"
+    ]
+  },
+  {
+    "row": 21649,
+    "id": "886869216584548478",
+    "name": "Jammu and Kashmir",
+    "url": "https://crex.com/team/jammu-and-kashmir-HB",
+    "status": 200,
+    "codes": [
+      "J&a;K"
+    ]
+  },
+  {
+    "row": 21677,
+    "id": "886869216584548450",
+    "name": "England U19",
+    "url": "https://crex.com/team/england-u19-8P",
+    "status": 200,
+    "codes": [
+      "ENG U19"
+    ]
+  },
+  {
+    "row": 21686,
+    "id": "886869216584548441",
+    "name": "Pakistan U19",
+    "url": "https://crex.com/team/pakistan-u19-8D",
+    "status": 200,
+    "codes": [
+      "PAK U19"
+    ]
+  },
+  {
+    "row": 21696,
+    "id": "886869216584548431",
+    "name": "FATA Region",
+    "url": "https://crex.com/team/fata-region-64",
+    "status": 200,
+    "codes": [
+      "FATA"
+    ]
+  },
+  {
+    "row": 21711,
+    "id": "886869216584548416",
+    "name": "Central Stags",
+    "url": "https://crex.com/team/central-stags-56",
+    "status": 200,
+    "codes": [
+      "CS"
+    ]
+  },
+  {
+    "row": 21723,
+    "id": "886869216584548404",
+    "name": "Lahore Lions",
+    "url": "https://crex.com/team/lahore-lions-1C9",
+    "status": 200,
+    "codes": [
+      "LL"
+    ]
+  },
+  {
+    "row": 21738,
+    "id": "886869216584548389",
+    "name": "Sydney Thunder",
+    "url": "https://crex.com/team/sydney-thunder-51",
+    "status": 200,
+    "codes": [
+      "SYT"
+    ]
+  },
+  {
+    "row": 21740,
+    "id": "886869216584548387",
+    "name": "Melbourne Renegades",
+    "url": "https://crex.com/team/melbourne-renegades-4L",
+    "status": 200,
+    "codes": [
+      "MLR"
+    ]
+  },
+  {
+    "row": 21742,
+    "id": "886869216584548385",
+    "name": "Adelaide Strikers",
+    "url": "https://crex.com/team/adelaide-strikers-4Q",
+    "status": 200,
+    "codes": [
+      "ADS"
+    ]
+  },
+  {
+    "row": 21743,
+    "id": "886869216584548384",
+    "name": "United Arab Emirates",
+    "url": "https://crex.com/team/united-arab-emirates-11",
+    "status": 200,
+    "codes": [
+      "UAE"
+    ]
+  },
+  {
+    "row": 21744,
+    "id": "886869216584548383",
+    "name": "Nepal",
+    "url": "https://crex.com/team/nepal-19",
+    "status": 200,
+    "codes": [
+      "NEP"
+    ]
+  },
+  {
+    "row": 21750,
+    "id": "886869216584548377",
+    "name": "Sydney Sixers",
+    "url": "https://crex.com/team/sydney-sixers-4O",
+    "status": 200,
+    "codes": [
+      "SYS"
+    ]
+  },
+  {
+    "row": 21759,
+    "id": "886869216584548368",
+    "name": "Delhi",
+    "url": "https://crex.com/team/delhi-GO",
+    "status": 200,
+    "codes": [
+      "DEL"
+    ]
+  },
+  {
+    "row": 21770,
+    "id": "886869216584548357",
+    "name": "New Zealand",
+    "url": "https://crex.com/team/new-zealand-R",
+    "status": 200,
+    "codes": [
+      "NZ"
+    ]
+  },
+  {
+    "row": 21772,
+    "id": "886869216584548355",
+    "name": "Australia",
+    "url": "https://crex.com/team/australia-Q",
+    "status": 200,
+    "codes": [
+      "AUS"
+    ]
+  },
+  {
+    "row": 21774,
+    "id": "886869216584548353",
+    "name": "South Africa",
+    "url": "https://crex.com/team/south-africa-P",
+    "status": 200,
+    "codes": [
+      "SA"
+    ]
+  },
+  {
+    "row": 21775,
+    "id": "886869216584548352",
+    "name": "Bangladesh",
+    "url": "https://crex.com/team/bangladesh-W",
+    "status": 200,
+    "codes": [
+      "BAN"
+    ]
+  }
+]

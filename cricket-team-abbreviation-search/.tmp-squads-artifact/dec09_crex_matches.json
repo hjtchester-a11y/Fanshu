@@ -1,0 +1,1131 @@
+{
+  "checked_on": "2026-12-09",
+  "source": "CREX",
+  "sitemap": "https://crex.com/crex_sitemap/team.xml",
+  "candidate_count": 350,
+  "profiles_attempted": 77,
+  "matches": [
+    {
+      "workbook_name": "Abu Dhabi Knight Riders",
+      "url": "https://crex.com/team/abu-dhabi-knight-riders-M3",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Abu Dhabi Knight Riders",
+          "code": "ADKR"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Adelaide Strikers",
+      "url": "https://crex.com/team/adelaide-strikers-4Q",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Adelaide Strikers",
+          "code": "ADS"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Andhra",
+      "url": "https://crex.com/team/andhra-GN",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Andhra",
+          "code": "ANDR"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Assam",
+      "url": "https://crex.com/team/assam-H2",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Assam",
+          "code": "ASM"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Australia",
+      "url": "https://crex.com/team/australia-Q",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Australia",
+          "code": "AUS"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Bahrain",
+      "url": "https://crex.com/team/bahrain-PM",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Bahrain",
+          "code": "BHR"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Bangladesh",
+      "url": "https://crex.com/team/bangladesh-W",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Bangladesh",
+          "code": "BAN"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Baroda",
+      "url": "https://crex.com/team/baroda-GW",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Baroda",
+          "code": "BRD"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Bengal",
+      "url": "https://crex.com/team/bengal-H4",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Bengal",
+          "code": "BEN"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Bhutan",
+      "url": "https://crex.com/team/bhutan-Z9",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Bhutan",
+          "code": "BHU"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Bihar",
+      "url": "https://crex.com/team/bihar-GD",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Bihar",
+          "code": "BIHR"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Brisbane Heat",
+      "url": "https://crex.com/team/brisbane-heat-4J",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Brisbane Heat",
+          "code": "BRH"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Canada",
+      "url": "https://crex.com/team/canada-70",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Canada",
+          "code": "CAN"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Central Stags",
+      "url": "https://crex.com/team/central-stags-56",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Central Stags",
+          "code": "CS"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Chandigarh",
+      "url": "https://crex.com/team/chandigarh-GF",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Chandigarh",
+          "code": "CG"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Chhattisgarh",
+      "url": "https://crex.com/team/chhattisgarh-H0",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Chhattisgarh",
+          "code": "CHG"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Delhi",
+      "url": "https://crex.com/team/delhi-GO",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Delhi",
+          "code": "DEL"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Dubai Capitals",
+      "url": "https://crex.com/team/dubai-capitals-M4",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Dubai Capitals",
+          "code": "DC"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Eldoret Tigers",
+      "url": "https://crex.com/team/eldoret-tigers-1M3",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Eldoret Tigers",
+          "code": "ET"
+        }
+      ]
+    },
+    {
+      "workbook_name": "England U19",
+      "url": "https://crex.com/team/england-u19-8P",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "England U19",
+          "code": "ENG U19"
+        }
+      ]
+    },
+    {
+      "workbook_name": "FATA Region",
+      "url": "https://crex.com/team/fata-region-64",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "FATA Region",
+          "code": "FATA"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Faisalabad Region",
+      "url": "https://crex.com/team/faisalabad-region-SW",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Faisalabad Region",
+          "code": "FAIS"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Goa",
+      "url": "https://crex.com/team/goa-GS",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Goa",
+          "code": "GOA"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Gujarat",
+      "url": "https://crex.com/team/gujarat-GX",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Gujarat",
+          "code": "GUJ"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Gulf Giants",
+      "url": "https://crex.com/team/gulf-giants-M5",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Gulf Giants",
+          "code": "GG"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Haryana",
+      "url": "https://crex.com/team/haryana-GL",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Haryana",
+          "code": "HAR"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Haryana Warriors",
+      "url": "https://crex.com/team/haryana-warriors-1M4",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Haryana Warriors",
+          "code": "HW"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Himachal Pradesh",
+      "url": "https://crex.com/team/himachal-pradesh-H1",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Himachal Pradesh",
+          "code": "HP"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Hobart Hurricanes",
+      "url": "https://crex.com/team/hobart-hurricanes-40",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Hobart Hurricanes",
+          "code": "HBH"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Hyderabad",
+      "url": "https://crex.com/team/hyderabad-H5",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Hyderabad",
+          "code": "HYD"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Ias Invincibles",
+      "url": "https://crex.com/team/ias-invincibles-K2",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "IAS Invincibles",
+          "code": "IAI"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Italy",
+      "url": "https://crex.com/team/italy-IS",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Italy",
+          "code": "ITA"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Jammu and Kashmir",
+      "url": "https://crex.com/team/jammu-and-kashmir-HB",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Jammu and Kashmir",
+          "code": "J&K"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Jersey",
+      "url": "https://crex.com/team/jersey-6Y",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Jersey",
+          "code": "JSY"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Jharkhand",
+      "url": "https://crex.com/team/jharkhand-H6",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Jharkhand",
+          "code": "JHKD"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Karnataka",
+      "url": "https://crex.com/team/karnataka-H9",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Karnataka",
+          "code": "KAR"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Kerala",
+      "url": "https://crex.com/team/kerala-GJ",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Kerala",
+          "code": "KER"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Lahore Lions",
+      "url": "https://crex.com/team/lahore-lions-1C9",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Lahore Lions",
+          "code": "LL"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Larkana Region",
+      "url": "https://crex.com/team/larkana-region-TF",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Larkana Region",
+          "code": "LRK"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Madhya Pradesh",
+      "url": "https://crex.com/team/madhya-pradesh-GQ",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Madhya Pradesh",
+          "code": "MP"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Maharashtra",
+      "url": "https://crex.com/team/maharashtra-GZ",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Maharashtra",
+          "code": "MAH"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Majees Titans",
+      "url": "https://crex.com/team/majees-titans-K7",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Majees Titans",
+          "code": "MAT"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Maldives",
+      "url": "https://crex.com/team/maldives-IQ",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Maldives",
+          "code": "MDV"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Matabeleland Tuskers",
+      "url": "https://crex.com/team/matabeleland-tuskers-145",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Matabeleland Tuskers",
+          "code": "MT"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Melbourne Renegades",
+      "url": "https://crex.com/team/melbourne-renegades-4L",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Melbourne Renegades",
+          "code": "MLR"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Meru Thunders",
+      "url": "https://crex.com/team/meru-thunders-1M0",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Meru Thunders",
+          "code": "MT"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Mountaineers",
+      "url": "https://crex.com/team/mountaineers-146",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Mountaineers",
+          "code": "MONT"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Mumbai",
+      "url": "https://crex.com/team/mumbai-GP",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Mumbai",
+          "code": "MUM"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Nairobi Lions",
+      "url": "https://crex.com/team/nairobi-lions-1M1",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Nairobi Lions",
+          "code": "NL"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Nepal",
+      "url": "https://crex.com/team/nepal-19",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Nepal",
+          "code": "NEP"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Nepal A",
+      "url": "https://crex.com/team/nepal-a-1GD",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Nepal A",
+          "code": "NEP-A"
+        }
+      ]
+    },
+    {
+      "workbook_name": "New Zealand",
+      "url": "https://crex.com/team/new-zealand-R",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "New Zealand",
+          "code": "NZ"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Northern Strikers",
+      "url": "https://crex.com/team/northern-strikers-DJ",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Northern Strikers",
+          "code": "NS"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Odisha",
+      "url": "https://crex.com/team/odisha-H3",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Odisha",
+          "code": "ODSA"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Pakistan U19",
+      "url": "https://crex.com/team/pakistan-u19-8D",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Pakistan U19",
+          "code": "PAK U19"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Perth Scorchers",
+      "url": "https://crex.com/team/perth-scorchers-4N",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Perth Scorchers",
+          "code": "PRS"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Puducherry",
+      "url": "https://crex.com/team/puducherry-GM",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Puducherry",
+          "code": "PDC"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Punjab",
+      "url": "https://crex.com/team/punjab-HC",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Punjab",
+          "code": "PUN"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Railways",
+      "url": "https://crex.com/team/railways-H8",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Railways",
+          "code": "RLYS"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Rajasthan",
+      "url": "https://crex.com/team/rajasthan-GV",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Rajasthan",
+          "code": "RAJ"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Royal Oman Stallions",
+      "url": "https://crex.com/team/royal-oman-stallions-K1",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Royal Oman Stallions",
+          "code": "ROS"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Saurashtra",
+      "url": "https://crex.com/team/saurashtra-GT",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Saurashtra",
+          "code": "SAUR"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Services",
+      "url": "https://crex.com/team/services-GR",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Services",
+          "code": "SER"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Singapore",
+      "url": "https://crex.com/team/singapore-6R",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Singapore",
+          "code": "SIN"
+        }
+      ]
+    },
+    {
+      "workbook_name": "South Africa",
+      "url": "https://crex.com/team/south-africa-P",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "South Africa",
+          "code": "SA"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Southern Rocks",
+      "url": "https://crex.com/team/southern-rocks-148",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Southern Rocks",
+          "code": "SR"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Sydney Sixers",
+      "url": "https://crex.com/team/sydney-sixers-4O",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Sydney Sixers",
+          "code": "SYS"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Sydney Thunder",
+      "url": "https://crex.com/team/sydney-thunder-51",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Sydney Thunder",
+          "code": "SYT"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Tamil Nadu",
+      "url": "https://crex.com/team/tamil-nadu-H7",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Tamil Nadu",
+          "code": "TN"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Thailand",
+      "url": "https://crex.com/team/thailand-IP",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Thailand",
+          "code": "THAI"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Tripura",
+      "url": "https://crex.com/team/tripura-HA",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Tripura",
+          "code": "TRI"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Uganda",
+      "url": "https://crex.com/team/uganda-HO",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Uganda",
+          "code": "UGN"
+        }
+      ]
+    },
+    {
+      "workbook_name": "United Arab Emirates",
+      "url": "https://crex.com/team/united-arab-emirates-11",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "United Arab Emirates",
+          "code": "UAE"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Uttar Pradesh",
+      "url": "https://crex.com/team/uttar-pradesh-HD",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Uttar Pradesh",
+          "code": "UP"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Uttarakhand",
+      "url": "https://crex.com/team/uttarakhand-GY",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Uttarakhand",
+          "code": "UTK"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Vidarbha",
+      "url": "https://crex.com/team/vidarbha-GU",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Vidarbha",
+          "code": "VID"
+        }
+      ]
+    },
+    {
+      "workbook_name": "Western Province",
+      "url": "https://crex.com/team/western-province-J7",
+      "status": 200,
+      "records": [
+        {
+          "source_name": "Western Province",
+          "code": "WP"
+        }
+      ]
+    }
+  ],
+  "no_sitemap_match": [
+    "Afghanistan (cyber)",
+    "Ag Sports W",
+    "Aghadi",
+    "Agra Royals W",
+    "Al Kareem",
+    "Almora Cricket",
+    "Am Flash",
+    "Amarkantak Tiger",
+    "Amethi Sunrisers",
+    "Anchor",
+    "Andhra Pradesh U23",
+    "Armed Police Force W",
+    "Arunachal Pradesh U23",
+    "Assam U23",
+    "Auckland Aces",
+    "Australia (Carlo)",
+    "Australia (cyber)",
+    "Australian National University",
+    "Bagmati Province W",
+    "Bajrang Club Raja Khera",
+    "Bangladesh (cyber)",
+    "Bareilly Thunder",
+    "Bhajjuwala Warriors",
+    "Bhigwan Riders",
+    "Bhilai Giants",
+    "Bihar U23",
+    "Black Pearl Noida",
+    "Blackhawks Noida",
+    "Brahma Warrior",
+    "Camberwell Magpies",
+    "Camberwell Magpies 1st Xi",
+    "Camp Swahili W",
+    "Canterbury Kings",
+    "Carlton 1st Xi",
+    "Carlton Cc",
+    "Casey South Melbourne",
+    "Casey South Melbourne 1st Xi",
+    "Catchers",
+    "Central Smashers",
+    "Chandigarh U23",
+    "Chargers Mumbai",
+    "Chennai Lions",
+    "Chennai Rhinos",
+    "Chennai Super Kings (Azazel)",
+    "Chennai Super Kings (Carlo)",
+    "Chevrolet Warriors",
+    "Chhattisgarh U23",
+    "Chicago Catchers",
+    "Chitkul Cricket Association",
+    "Chitrakoot Tribes",
+    "City Hulks",
+    "Courageous",
+    "Dallas Smashers",
+    "Dandenong",
+    "Dandenong 1st Xi",
+    "Danube Titans W",
+    "Dc Eagles",
+    "Dca Aligarh U23",
+    "Dca Jalaun U23",
+    "Decent Group",
+    "Deesa",
+    "Delhi Capitals (Anjidan)",
+    "Delhi Capitals (Demonslayer)",
+    "Delhi Capitals (Sharoock)",
+    "Delhi Royals - Kenya",
+    "Delhi U23",
+    "Dharani Village Bihar Club",
+    "Dp World Lions",
+    "Dvo Mumbai",
+    "Eagles",
+    "Eagleton Challengers",
+    "Eagleton Riders",
+    "Eastlake Cc",
+    "Ekaa Lions",
+    "Elite Eagles Pune (19) U19",
+    "England (cyber)",
+    "England A W",
+    "Essendon",
+    "Essendon 1st Xi",
+    "Farah Fighters",
+    "Fast Runners",
+    "Footscray",
+    "Footscray 1st Xi",
+    "Fortner Boys",
+    "Frankston Peninsula",
+    "Frankston Peninsula 1st Xi",
+    "Futuristic W",
+    "Gamdevi CC",
+    "Gandaki Province W",
+    "Geelong",
+    "Geelong 1st Xi",
+    "Germany (cyber)",
+    "Ghaziabad Knights",
+    "Ghaziabad Sunrisers",
+    "Ginninderra",
+    "Greenvale Kangaroos",
+    "Greenvale Kangaroos 1st Xi",
+    "Ground Skippers",
+    "Gujarat U23",
+    "Guru Gobind Singh Study Circle",
+    "Guwahati Utilities Company Ltd",
+    "Hawks Chennai",
+    "Himachal Pradesh U23",
+    "Hirani",
+    "Hustlers",
+    "Hustlers Chennai",
+    "Hyderabad U23",
+    "Ideal Avengers",
+    "Ideal Falcons",
+    "India (Jdemen)",
+    "India (cyber)",
+    "India A W",
+    "India W",
+    "Indian Institute Of Architects",
+    "Islamabad Fighters",
+    "Jammu And Kashmir U23",
+    "Jharkhand U23",
+    "Jobo Cougars",
+    "Jsk Shashank Adventure",
+    "Karachi Blues",
+    "Karnali Province W",
+    "Kerala U23",
+    "Khalsa Jammu",
+    "Khalsa Warriors Nanded",
+    "Khanewal Kings",
+    "Khimsar Raj Club",
+    "Kingston Hawthorn",
+    "Kingston Hawthorn 1st Xi",
+    "Kosamdi Sre",
+    "Kuchaman Knights",
+    "Kushinagar Lions",
+    "La Lions",
+    "Lahore Whites",
+    "Legends Singapore",
+    "Lonar Leons",
+    "London Giants",
+    "Lumbini Province W",
+    "Madhesh Province W",
+    "Madhya Pradesh U23",
+    "Mailsi Titans",
+    "Markhor Cricketers",
+    "Marol Cc",
+    "Marvelous Mermaid W",
+    "Mavericks Chennai",
+    "Meghalaya U23",
+    "Melbourne 1st Xi",
+    "Melbourne Cc",
+    "Melbourne University",
+    "Melbourne University 1st Xi",
+    "Military",
+    "Millionaires",
+    "Mizoram U23",
+    "Ml Spine Strikers",
+    "Multan Tigers Gujrat",
+    "Mumbai Indians (Azazel)",
+    "Mumbai Indians (Sharoock)",
+    "Mumbai Indians (carlo)",
+    "Muscat Thunderers",
+    "Mustafa Fragrance",
+    "Nakatunya W",
+    "Narang Nav Imperial Ninjas",
+    "Navjeevan Rawat Rangers",
+    "New Zealand (cyber)",
+    "Night Avengers",
+    "Nitros",
+    "North Canberra Gungahlin",
+    "North West",
+    "Northcote",
+    "Northcote 1st Xi",
+    "Northern Districts",
+    "Ny Yorkers",
+    "Okara King Squad",
+    "Omara",
+    "Otago Volts",
+    "Pakistan (cyber)",
+    "Pakistan W",
+    "Pamba W",
+    "Param Warriors",
+    "Patna Pacers",
+    "Performers Mumbai",
+    "Pirates Cc",
+    "Pondicherry U23",
+    "Punjab Titans - Kenya",
+    "Punjab U23",
+    "Qci Warriors Raipur",
+    "Queanbeyan",
+    "Radha Madhav Cricket Club W",
+    "Railways U23",
+    "Rajanpur Strikers",
+    "Rajasthan Royals (Anjidan)",
+    "Rajasthan Royals (Demonslayer)",
+    "Rajasthan Royals (Sharoock)",
+    "Rajasthan Royals Academy Pune U19",
+    "Rajasthan U23",
+    "Rani Laxmi Bai X1 W",
+    "Rawalpindi United",
+    "Red Raiders",
+    "Renegades Chennai",
+    "Republic Of Ireland (cyber)",
+    "Richmond 1St Xi",
+    "Richmond Cc",
+    "Ringwood",
+    "Ringwood 1st Xi",
+    "Roots Vyara",
+    "Royal Challengers Bengaluru (Bruce)",
+    "Royal Challengers Bengaluru (Eagleblaze)",
+    "Royal Challengers Bengaluru (Sharoock)",
+    "Ruhuna",
+    "SCC Maldives",
+    "Sac Group Of Companies",
+    "Samurai Warriors Reloaded",
+    "Satrap Sports",
+    "Saurashtra U23",
+    "Screaming Eagles",
+    "Senior Quarters W",
+    "Shani Shignapur Sports",
+    "Sharjah Warriors",
+    "Shimla Swingers",
+    "Sialkot Warriors",
+    "Signature Classic Outlaws",
+    "Sikkim U23",
+    "Silly Squads",
+    "Singh-E-Punjab Patiala",
+    "Smashers",
+    "Sohar Smashers W",
+    "South Africa (cyber)",
+    "South Africa W",
+    "South Zone Tigers",
+    "Southern Hitters",
+    "Sri Lanka (cyber)",
+    "St Kilda",
+    "St Kilda 1st Xi",
+    "Star Eleven W",
+    "Strikers",
+    "Subiaco Floreat",
+    "Sudur Paschim Province W",
+    "Sunrisers Hyderabad (Anjidan)",
+    "Sunrisers Hyderabad (Demonslayer)",
+    "Sunrisers Hyderabad (Sharoock)",
+    "Surguja Royals",
+    "Tamil Nadu U23",
+    "Tanaji Cricketers",
+    "Thailand (cyber)",
+    "The Blended Brigade",
+    "The Blossoms W",
+    "Thunderwolves",
+    "Titans Chennai",
+    "Titans Siliguri",
+    "Topside Siliguri",
+    "Town Templers",
+    "Tribhuwan Army W",
+    "Tuggeranong 1St Grade",
+    "Tunga Sports",
+    "Uk Fashion Bharuch",
+    "Uttar Pradesh U23",
+    "Uzbekistan",
+    "Varanasi Warriors",
+    "Vav Samaj",
+    "Vidyasagar Cricket Academy W",
+    "Warriors Kenya",
+    "Wellington Firebirds",
+    "West Indies (cyber)",
+    "West Indies W",
+    "Western District",
+    "Western Province W",
+    "Western Warriors Malaysia",
+    "Weston Creek Molonglo",
+    "Wild Cats",
+    "Wonder (Women) W",
+    "Yalla Shabab Giant",
+    "Zimbabwe (cyber)",
+    "eyeland",
+    "university of western australia"
+  ]
+}

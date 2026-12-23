@@ -1,0 +1,4 @@
+import urllib.request,re
+h=urllib.request.urlopen(urllib.request.Request('https://crex.com/crex_sitemap/team.xml',headers={'User-Agent':'Mozilla/5.0'}),timeout=15).read().decode('utf-8','replace');locs=re.findall(r'<loc>([^<]+)</loc>',h)
+for n in ['khalsa-warriors-nanded','vav-samaj','dca-aligarh','dca-jalaun','deesa','guru-gobind-singh-study-circle','khalsa-kings-haryana','meru-thunders','bagmati-province','dvo-mumbai','senior-quarters','pamba','gandaki','al-nujoom','brahma-warrior','renegades-chennai','mavericks-chennai','mailsi-titans','rawalpindi-united','fast-runners','wild-cats','courageous','military','singh-e-punjab','al-buraaq','ekaa-lions','england-a-w','india-a-w','bhigwan-riders','patna-pacers','northern-strikers','north-west','lahore-lions']:
+ print(n,[u for u in locs if '/team/'+n+'-' in u and not u.endswith('/matches')][:12])
