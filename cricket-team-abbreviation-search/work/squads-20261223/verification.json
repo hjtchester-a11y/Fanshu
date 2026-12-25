@@ -1,0 +1,18 @@
+{
+  "rows": 22269,
+  "changed_shortnames": 224,
+  "changed_by_status": {
+    "推断、未核实": 96,
+    "来源已核实": 128
+  },
+  "audit_rows": 3177,
+  "audit_status": {
+    "推断、未核实": 180,
+    "现有简称，未核实": 1726,
+    "来源已核实": 1269,
+    "历史来源已核实，本次未确认": 2
+  },
+  "source_unchanged": true,
+  "other_values_unchanged": true,
+  "id_text_preserved": true
+}

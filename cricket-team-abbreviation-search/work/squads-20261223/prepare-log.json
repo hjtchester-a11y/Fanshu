@@ -1,0 +1,251 @@
+{
+  "updates": 224,
+  "summary": {
+    "推断、未核实": 180,
+    "现有简称，未核实": 1726,
+    "来源已核实": 1269,
+    "历史来源已核实，本次未确认": 2
+  },
+  "sample": [
+    {
+      "row": 2,
+      "id": "905426349044891649",
+      "name": "Wolf Wonders W",
+      "old": "Wolf Wonders W",
+      "code": "WW-W",
+      "status": "推断、未核实"
+    },
+    {
+      "row": 3,
+      "id": "905426349044891648",
+      "name": "Firebirds W",
+      "old": "Firebirds W",
+      "code": "FIR-W",
+      "status": "推断、未核实"
+    },
+    {
+      "row": 4,
+      "id": "905409113441794049",
+      "name": "Nokha Rathi Titans",
+      "old": "Nokha Rathi Titans",
+      "code": "NRT",
+      "status": "推断、未核实"
+    },
+    {
+      "row": 5,
+      "id": "905409113441794048",
+      "name": "Nokha Rathi Royals",
+      "old": "Nokha Rathi Royals",
+      "code": "NRR",
+      "status": "推断、未核实"
+    },
+    {
+      "row": 6,
+      "id": "905408978896889857",
+      "name": "Indian Noida",
+      "old": "Indian Noida",
+      "code": "IN",
+      "status": "推断、未核实"
+    },
+    {
+      "row": 7,
+      "id": "905408978896889856",
+      "name": "Tejas Noida",
+      "old": "Tejas Noida",
+      "code": "TN",
+      "status": "推断、未核实"
+    },
+    {
+      "row": 8,
+      "id": "905408508140812289",
+      "name": "Super Strikers W",
+      "old": "Super Strikers W",
+      "code": "SS-W",
+      "status": "推断、未核实"
+    },
+    {
+      "row": 9,
+      "id": "905408508140812288",
+      "name": "Pearl Panthers W",
+      "old": "Pearl Panthers W",
+      "code": "PP-W",
+      "status": "推断、未核实"
+    },
+    {
+      "row": 10,
+      "id": "905406482463944704",
+      "name": "Alwar Super Kings",
+      "old": "Alwar Super Kings",
+      "code": "ASK",
+      "status": "推断、未核实"
+    },
+    {
+      "row": 11,
+      "id": "905390879346882560",
+      "name": "The Spade Aces",
+      "old": "The Spade Aces",
+      "code": "TSA",
+      "status": "推断、未核实"
+    },
+    {
+      "row": 12,
+      "id": "905389156310022145",
+      "name": "Six Troopers",
+      "old": "Six Troopers",
+      "code": "ST",
+      "status": "推断、未核实"
+    },
+    {
+      "row": 13,
+      "id": "905389156310022144",
+      "name": "Six Super Kings",
+      "old": "Six Super Kings",
+      "code": "SSK",
+      "status": "推断、未核实"
+    },
+    {
+      "row": 14,
+      "id": "905260794094645249",
+      "name": "Al Hilal Association",
+      "old": "Al Hilal Association",
+      "code": "Al HA",
+      "status": "推断、未核实"
+    },
+    {
+      "row": 15,
+      "id": "905260794094645248",
+      "name": "Cosmos Bhatkal",
+      "old": "Cosmos Bhatkal",
+      "code": "CB",
+      "status": "推断、未核实"
+    },
+    {
+      "row": 20,
+      "id": "905199962560221184",
+      "name": "Walton",
+      "old": "Walton",
+      "code": "WAL",
+      "status": "推断、未核实"
+    },
+    {
+      "row": 23,
+      "id": "905198552619755521",
+      "name": "Seven Rings Cement",
+      "old": "Seven Rings Cement",
+      "code": "SRC",
+      "status": "推断、未核实"
+    },
+    {
+      "row": 51,
+      "id": "904762605772015616",
+      "name": "Cap Alwar Royals",
+      "old": "Cap Alwar Royals",
+      "code": "CAR",
+      "status": "推断、未核实"
+    },
+    {
+      "row": 62,
+      "id": "904024624056428544",
+      "name": "Thunderbolt Tankaria",
+      "old": "Thunderbolt Tankaria",
+      "code": "TT",
+      "status": "推断、未核实"
+    },
+    {
+      "row": 66,
+      "id": "903842641166743552",
+      "name": "Dera Murad Jamali Ibexes",
+      "old": "Dera Murad Jamali Ibexes",
+      "code": "DMJI",
+      "status": "推断、未核实"
+    },
+    {
+      "row": 78,
+      "id": "903434093773449217",
+      "name": "AJK Jaguars",
+      "old": "AJK Jaguars",
+      "code": "AJJ",
+      "status": "来源已核实"
+    },
+    {
+      "row": 79,
+      "id": "903434093773449216",
+      "name": "Sialkot Bisons",
+      "old": "Sialkot Bisons",
+      "code": "SIB",
+      "status": "来源已核实"
+    },
+    {
+      "row": 80,
+      "id": "903415206214361089",
+      "name": "Hyderabad Hawks Pakistan",
+      "old": "Hyderabad Hawks Pakistan",
+      "code": "HHP",
+      "status": "推断、未核实"
+    },
+    {
+      "row": 82,
+      "id": "903407540540778497",
+      "name": "Lahore Eagles",
+      "old": "Lahore Eagles",
+      "code": "LAE",
+      "status": "来源已核实"
+    },
+    {
+      "row": 116,
+      "id": "902931312612399104",
+      "name": "Bolton",
+      "old": "Bolton",
+      "code": "BOL",
+      "status": "推断、未核实"
+    },
+    {
+      "row": 141,
+      "id": "902661179234918400",
+      "name": "Nangarhar Cosmic",
+      "old": "NAN",
+      "code": "NGC",
+      "status": "来源已核实"
+    },
+    {
+      "row": 142,
+      "id": "902661179222407168",
+      "name": "Akcel United Kabul",
+      "old": "KBL",
+      "code": "AUK",
+      "status": "来源已核实"
+    },
+    {
+      "row": 143,
+      "id": "902661090991038464",
+      "name": "Kandahar Warriors",
+      "old": "KND",
+      "code": "KDW",
+      "status": "来源已核实"
+    },
+    {
+      "row": 166,
+      "id": "902510472368371712",
+      "name": "Fearless Fighters Agra",
+      "old": "Fearless Fighters Agra",
+      "code": "FFA",
+      "status": "推断、未核实"
+    },
+    {
+      "row": 194,
+      "id": "901881305809397760",
+      "name": "Amucc",
+      "old": "Amucc",
+      "code": "AMU",
+      "status": "推断、未核实"
+    },
+    {
+      "row": 196,
+      "id": "901874778889338880",
+      "name": "Kerala Tigers",
+      "old": "Kerala Tigers",
+      "code": "KT",
+      "status": "推断、未核实"
+    }
+  ]
+}
