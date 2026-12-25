@@ -37,7 +37,7 @@ When only one eligible source provides a code, copy that source's code exactly. 
 
 Do not average, concatenate, normalize into a new code, or otherwise author a compromise. Copy the selected source code exactly. Record the selected source, its code, and the competing source codes in Source and Notes, and mark the disagreement. When using the random fallback, state that the source was selected at random. Random selection applies only among eligible records meeting the minimum evidence standard below, never among inaccessible pages, snippets, unrelated teams, or different competitions.
 
-When a source provides a dedicated short-name or code field, copy its value exactly, including when that value happens to match the full team name. Do not replace a published field value with a self-created shorter code. Treat a team name shown only as page text, without a dedicated short-name or code field, as no usable code. If no source provides an eligible code, use the inference fallback in [SKILL.md](../SKILL.md) only when the user permits inference. Clearly distinguish that inference from sourced codes.
+When a source provides a dedicated short-name or code field, copy its value exactly, including when that value happens to match the full team name. Do not replace a published field value with a self-created shorter code. Treat a team name shown only as page text, without a dedicated short-name or code field, as no usable code.
 
 Record the page URL and what the lookup returned. Use `no relevant result` for an accessible page without a matching code. Capture access limitations separately, such as `blocked`, `requires login`, or `dynamic page unavailable`. Record search-tool failures separately from page access failures. Search snippets can help locate pages. Verification uses the evidence below.
 
@@ -48,4 +48,4 @@ To mark a code as verified, require either of the following.
 1. one accessible page that explicitly labels the abbreviation/code and its team; or
 2. two independent accessible sources that use the same short code in the same competition/context.
 
-For results below this standard, follow the inference fallback in [SKILL.md](../SKILL.md) and keep the verification status visible.
+If no eligible code meets this standard after the relevant checks, follow [Automatic inference](../SKILL.md#automatic-inference) by default. Keep inferred codes clearly marked as unverified. Honor explicit requests for verified codes only.

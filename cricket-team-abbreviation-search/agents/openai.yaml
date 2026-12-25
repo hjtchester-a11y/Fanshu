@@ -1,4 +1,4 @@
 interface:
   display_name: "Cricket Team Abbreviation Search"
-  short_description: "Find cricket team short codes across trusted sources"
-  default_prompt: "Use $cricket-team-abbreviation-search to find and verify cricket team abbreviations across the configured cricket websites."
+  short_description: "Verify cricket team codes and infer missing abbreviations"
+  default_prompt: "Use $cricket-team-abbreviation-search to verify cricket team abbreviations first, then automatically infer missing codes and mark them as unverified."
